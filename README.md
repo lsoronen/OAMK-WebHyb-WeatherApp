@@ -1,4 +1,4 @@
-# OAMK-WebHyb-ToDoApp
+# OAMK-WebHyb-WeatherApp
 Web- ja hybriditeknologiat mobiiliohjelmoinnissa IN00CT08-3
 
 Kurssin viikkotehtävän 7 palautus. 
